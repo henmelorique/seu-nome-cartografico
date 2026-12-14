@@ -6,7 +6,7 @@ Cada letra deste alfabeto é um percurso feito **apenas por ruas reais** de uma 
 
 **Acesse:** https://henmelorique.github.io/seu-nome-cartografico/
 
-Também dá para abrir com uma palavra já preenchida: `?palavra=BRASIL`.
+Também dá para abrir com uma palavra já preenchida: `?palavra=CARTO/GRAFIA` (e escolher o estilo com `&estilo=colorido`, `traco` ou `monocromo`). Para abrir direto no alfabeto, use `#alfabeto`.
 
 ## O alfabeto
 
@@ -43,9 +43,17 @@ Vários mapas foram girados para a letra ficar em pé; a página mostra quanto c
 
 A paleta é inspirada no folclore brasileiro.
 
-- **Chita** — cada quadro ganha uma cor; a letra fica em creme ou marinho para manter o contraste.
-- **Bandeirinhas** — papel creme, cada letra numa cor, em sequência.
-- **Uma cor** — escolha uma das nove cores.
+- **Colorido** — cada quadro ganha uma cor; a letra fica em creme ou marinho para manter o contraste.
+- **Traço Colorido** — papel creme, cada letra numa cor, em sequência.
+- **Monocromo** — escolha uma das nove cores.
+
+## Quebrando a linha
+
+Você decide onde a palavra quebra: digite `/` (ou aperte Enter) no campo, ou toque numa letra da imagem para quebrar — ou juntar — a linha logo depois dela. Assim `CARTO/GRAFIA` fica em duas linhas do jeito que você quiser.
+
+## Aba Alfabeto
+
+Mostra as 26 letras. Cada uma abre uma ficha com a capital, as coordenadas do centro do recorte, o tamanho do recorte e quanto o mapa foi girado, com link para o lugar no OpenStreetMap.
 
 ## Estrutura
 

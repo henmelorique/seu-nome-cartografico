@@ -117,3 +117,65 @@ input[type="text"]:focus { outline: 3px solid #FDCB0F; outline-offset: 2px; }
 
 .rodape { padding-top: 32px; padding-bottom: 48px; color: var(--tinta-suave); font-size: 14px; }
 .rodape a { color: var(--marinho); }
+
+/* ---------- Abas ---------- */
+.abas { display: flex; gap: 6px; margin-top: 32px; border-bottom: 2px solid var(--tinta); }
+.abas [role="tab"] {
+  font: 400 20px "Ultra", Georgia, serif;
+  padding: 10px 20px 8px;
+  border: 2px solid transparent; border-bottom: none;
+  border-radius: 12px 12px 0 0;
+  background: transparent; color: var(--tinta-suave); cursor: pointer;
+  margin-bottom: -2px;
+}
+.abas [role="tab"][aria-selected="true"] { background: var(--tinta); color: var(--creme); }
+.abas [role="tab"]:focus-visible { outline: 3px solid #FDCB0F; outline-offset: 2px; }
+
+kbd {
+  font: 600 12px Inter, system-ui, sans-serif;
+  border: 1px solid var(--tinta-suave); border-bottom-width: 2px; border-radius: 4px;
+  padding: 0 4px; background: #fffaf3; color: var(--tinta);
+}
+#tela { cursor: pointer; }
+.dica-palco { color: var(--tinta-suave); font-size: 14px; margin: 10px 0 0; text-align: center; }
+
+/* ---------- Grade do alfabeto ---------- */
+.intro-alfabeto { color: var(--tinta-suave); margin: 28px 0 20px; }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+.carta {
+  background: transparent; border: 0; padding: 0; text-align: left; cursor: pointer; color: var(--tinta);
+  font: inherit;
+}
+.carta canvas { width: 100%; height: auto; display: block; border-radius: 6px; transition: transform .15s; }
+.carta:hover canvas, .carta:focus-visible canvas { transform: translateY(-3px); }
+.carta:focus-visible { outline: 3px solid #FDCB0F; outline-offset: 4px; border-radius: 8px; }
+.carta .legenda { display: flex; align-items: baseline; gap: 8px; margin-top: 8px; }
+.carta b { font: 400 22px "Ultra", Georgia, serif; }
+.carta span { font-size: 13px; color: var(--tinta-suave); }
+
+/* ---------- Ficha da letra ---------- */
+dialog#ficha {
+  border: 0; padding: 0; border-radius: 18px; max-width: min(960px, 94vw); width: 100%;
+  background: var(--creme); color: var(--tinta);
+  box-shadow: 0 24px 80px rgba(0,0,0,.35);
+}
+dialog#ficha::backdrop { background: rgba(30, 26, 22, .55); }
+.ficha-corpo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; padding: 28px; position: relative; }
+#ficha-tela { width: 100%; height: auto; border-radius: 10px; }
+.ficha-letra { font: 400 72px/1 "Ultra", Georgia, serif; margin: 0; }
+.ficha-info h3 { font: 400 28px "Ultra", Georgia, serif; margin: 6px 0 18px; }
+.ficha-info dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin: 0 0 22px; font-size: 15px; }
+.ficha-info dt { font-weight: 700; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-suave); padding-top: 2px; }
+.ficha-info dd { margin: 0; font-variant-numeric: tabular-nums; }
+.ficha-acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.ficha-acoes .botao { text-decoration: none; display: inline-block; }
+.botao.secundario { background: transparent; color: var(--tinta); border-color: var(--tinta); }
+.fechar {
+  position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%;
+  border: 0; background: var(--creme); font-size: 30px; line-height: 1; cursor: pointer; color: var(--tinta);
+  box-shadow: 0 2px 8px rgba(0,0,0,.18); z-index: 1;
+}
+@media (max-width: 700px) {
+  .ficha-corpo { grid-template-columns: 1fr; padding: 20px; gap: 16px; }
+  .ficha-letra { font-size: 52px; }
+}

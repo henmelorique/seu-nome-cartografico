@@ -11,57 +11,87 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
   <header class="topo">
     <h1>Seu Nome<br>Cartográfico</h1>
     <p class="lead">Escreva qualquer palavra com ruas de verdade. Cada letra é um percurso por ruas reais de uma capital brasileira — 26 letras, 26 capitais.</p>
+    <nav class="abas" role="tablist" aria-label="Seções">
+      <button type="button" role="tab" id="aba-criar" aria-controls="painel-criar" aria-selected="true">Criar</button>
+      <button type="button" role="tab" id="aba-alfabeto" aria-controls="painel-alfabeto" aria-selected="false">Alfabeto</button>
+    </nav>
   </header>
 
   <main>
-    <section class="controles" aria-label="Opções">
-      <label class="campo">
-        <span class="rotulo">Sua palavra</span>
-        <input id="palavra" type="text" maxlength="24" value="HENRIQUE" autocomplete="off" spellcheck="false" aria-describedby="dica">
-        <small id="dica">Letras de A a Z. Acentos viram a letra sem acento; espaços quebram a linha.</small>
-      </label>
+    <!-- ===== CRIAR ===== -->
+    <section id="painel-criar" role="tabpanel" aria-labelledby="aba-criar">
+      <div class="controles">
+        <label class="campo">
+          <span class="rotulo">Sua palavra</span>
+          <input id="palavra" type="text" maxlength="30" autocomplete="off" spellcheck="false" aria-describedby="dica">
+          <small id="dica">Use <kbd>/</kbd> ou <kbd>Enter</kbd> para quebrar a linha — ou toque numa letra da imagem para quebrar depois dela.</small>
+        </label>
 
-      <div class="campo">
-        <span class="rotulo">Estilo</span>
-        <div class="modos" role="radiogroup" aria-label="Estilo">
-          <button type="button" class="modo" data-modo="chita" role="radio">Chita</button>
-          <button type="button" class="modo" data-modo="bandeirinhas" role="radio">Bandeirinhas</button>
-          <button type="button" class="modo" data-modo="umacor" role="radio">Uma cor</button>
+        <div class="campo">
+          <span class="rotulo">Estilo</span>
+          <div class="modos" role="radiogroup" aria-label="Estilo">
+            <button type="button" class="modo" data-modo="colorido" role="radio">Colorido</button>
+            <button type="button" class="modo" data-modo="traco" role="radio">Traço Colorido</button>
+            <button type="button" class="modo" data-modo="monocromo" role="radio">Monocromo</button>
+          </div>
+        </div>
+
+        <div class="campo" id="campo-cores">
+          <span class="rotulo">Cor</span>
+          <div class="cores" id="cores" role="radiogroup" aria-label="Cor"></div>
+        </div>
+
+        <div class="campo linha">
+          <label class="check"><input id="cidades" type="checkbox" checked> Mostrar as cidades na imagem</label>
+          <button type="button" id="baixar" class="botao">Baixar PNG</button>
         </div>
       </div>
 
-      <div class="campo" id="campo-cores">
-        <span class="rotulo">Cor</span>
-        <div class="cores" id="cores" role="radiogroup" aria-label="Cor"></div>
+      <div class="palco">
+        <canvas id="tela" role="img" aria-label="Palavra escrita com ruas"></canvas>
       </div>
+      <p class="dica-palco">Toque numa letra para quebrar (ou juntar) a linha depois dela.</p>
 
-      <div class="campo linha">
-        <label class="check"><input id="cidades" type="checkbox" checked> Mostrar as cidades na imagem</label>
-        <button type="button" id="baixar" class="botao">Baixar PNG</button>
-      </div>
+      <section class="roteiro">
+        <h2>Sua palavra passa por</h2>
+        <ul id="lista"></ul>
+      </section>
     </section>
 
-    <section class="palco" aria-live="polite">
-      <canvas id="tela" role="img" aria-label="Palavra escrita com ruas"></canvas>
-    </section>
-
-    <section class="roteiro">
-      <h2>Sua palavra passa por</h2>
-      <ul id="lista"></ul>
+    <!-- ===== ALFABETO ===== -->
+    <section id="painel-alfabeto" role="tabpanel" aria-labelledby="aba-alfabeto" hidden>
+      <p class="intro-alfabeto">As 26 letras e as capitais de onde vieram. Toque numa letra para ver os detalhes.</p>
+      <div class="grade" id="grade"></div>
     </section>
   </main>
+
+  <dialog id="ficha" aria-labelledby="ficha-titulo">
+    <div class="ficha-corpo">
+      <canvas id="ficha-tela" width="720" height="720" role="img"></canvas>
+      <div class="ficha-info">
+        <p class="ficha-letra" id="ficha-titulo"></p>
+        <h3 id="ficha-cidade"></h3>
+        <dl id="ficha-dados"></dl>
+        <div class="ficha-acoes">
+          <a id="ficha-mapa" class="botao" target="_blank" rel="noopener">Ver no OpenStreetMap</a>
+          <button type="button" id="ficha-usar" class="botao secundario">Escrever com esta letra</button>
+        </div>
+      </div>
+      <button type="button" class="fechar" id="ficha-fechar" aria-label="Fechar">×</button>
+    </div>
+  </dialog>
 
   <footer class="rodape">
     <p>Um projeto de <strong>Henrique</strong>. Inspirado na <em>Igaratipo</em>, a tipografia feita com rios da marca Amazônia.</p>
     <p>Dados de ruas © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a>, sob licença ODbL. Fonte Ultra (Apache 2.0). <a href="https://github.com/henmelorique/seu-nome-cartografico">Código no GitHub</a>.</p>
   </footer>
 
-  <script src="assets/app.js?v=2"></script>
+  <script src="assets/app.js?v=3"></script>
 </body>
 </html>
