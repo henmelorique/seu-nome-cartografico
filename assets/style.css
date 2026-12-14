@@ -29,7 +29,7 @@ body {
 h1 {
   font-family: "Ultra", Georgia, serif;
   font-weight: 400;
-  font-size: clamp(44px, 8vw, 96px);
+  font-size: clamp(30px, 10.4vw, 96px);
   line-height: 0.95;
   margin: 0 0 20px;
   letter-spacing: -0.01em;
