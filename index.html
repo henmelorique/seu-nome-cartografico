@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seu Nome Cartográfico</title>
+  <meta name="description" content="Escreva seu nome com ruas de verdade: um alfabeto em que cada letra é um trecho de ruas reais de uma capital brasileira.">
+  <meta property="og:title" content="Seu Nome Cartográfico">
+  <meta property="og:description" content="Cada letra é um percurso por ruas reais de uma capital brasileira.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Seu Nome<br>Cartográfico</h1>
+    <p class="lead">Escreva qualquer palavra com ruas de verdade. Cada letra é um percurso por ruas reais de uma capital brasileira — 26 letras, 26 capitais.</p>
+  </header>
+
+  <main>
+    <section class="controles" aria-label="Opções">
+      <label class="campo">
+        <span class="rotulo">Sua palavra</span>
+        <input id="palavra" type="text" maxlength="24" value="HENRIQUE" autocomplete="off" spellcheck="false" aria-describedby="dica">
+        <small id="dica">Letras de A a Z. Acentos viram a letra sem acento; espaços quebram a linha.</small>
+      </label>
+
+      <div class="campo">
+        <span class="rotulo">Estilo</span>
+        <div class="modos" role="radiogroup" aria-label="Estilo">
+          <button type="button" class="modo" data-modo="chita" role="radio">Chita</button>
+          <button type="button" class="modo" data-modo="bandeirinhas" role="radio">Bandeirinhas</button>
+          <button type="button" class="modo" data-modo="umacor" role="radio">Uma cor</button>
+        </div>
+      </div>
+
+      <div class="campo" id="campo-cores">
+        <span class="rotulo">Cor</span>
+        <div class="cores" id="cores" role="radiogroup" aria-label="Cor"></div>
+      </div>
+
+      <div class="campo linha">
+        <label class="check"><input id="cidades" type="checkbox" checked> Mostrar as cidades na imagem</label>
+        <button type="button" id="baixar" class="botao">Baixar PNG</button>
+      </div>
+    </section>
+
+    <section class="palco" aria-live="polite">
+      <canvas id="tela" role="img" aria-label="Palavra escrita com ruas"></canvas>
+    </section>
+
+    <section class="roteiro">
+      <h2>Sua palavra passa por</h2>
+      <ul id="lista"></ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Um projeto de <strong>Henrique</strong>. Inspirado na <em>Igaratipo</em>, a tipografia feita com rios da marca Amazônia.</p>
+    <p>Dados de ruas © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a>, sob licença ODbL. Fonte Ultra (Apache 2.0). <a href="https://github.com/henmelorique/seu-nome-cartografico">Código no GitHub</a>.</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
