@@ -82,4 +82,4 @@ Em `dados/alfabeto.json`, cada letra tem a capital, as coordenadas do centro do 
 - Inspirado na *Igaratipo*, a tipografia feita a partir de rios reais criada para a marca Amazônia.
 - Código sob licença MIT (`LICENSE`).
 
-Um projeto de Henrique.
+Um projeto de [Henrique Melo](https://www.linkedin.com/in/henrique-melo-gis) · [LinkedIn](https://www.linkedin.com/in/henrique-melo-gis).
