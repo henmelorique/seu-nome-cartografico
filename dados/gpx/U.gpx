@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Seu Nome Cartográfico" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Letra U — Belo Horizonte</name>
+    <desc>Percurso por ruas reais que forma a letra U em Belo Horizonte. Seu Nome Cartográfico.</desc>
+    <copyright author="Colaboradores do OpenStreetMap">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://henmelorique.github.io/seu-nome-cartografico/"><text>Seu Nome Cartográfico</text></link>
+    <bounds minlat="-19.937887" minlon="-43.943997" maxlat="-19.924962" maxlon="-43.932900"/>
+  </metadata>
+  <trk>
+    <name>Letra U — Belo Horizonte</name>
+    <trkseg>
+      <trkpt lat="-19.924962" lon="-43.941662"/>
+      <trkpt lat="-19.925787" lon="-43.941893"/>
+      <trkpt lat="-19.926187" lon="-43.942026"/>
+      <trkpt lat="-19.927250" lon="-43.942263"/>
+      <trkpt lat="-19.927268" lon="-43.942266"/>
+      <trkpt lat="-19.927336" lon="-43.942298"/>
+      <trkpt lat="-19.927443" lon="-43.942318"/>
+      <trkpt lat="-19.927514" lon="-43.942331"/>
+      <trkpt lat="-19.927656" lon="-43.942358"/>
+      <trkpt lat="-19.927674" lon="-43.942361"/>
+      <trkpt lat="-19.927746" lon="-43.942375"/>
+      <trkpt lat="-19.927935" lon="-43.942449"/>
+      <trkpt lat="-19.927986" lon="-43.942477"/>
+      <trkpt lat="-19.928039" lon="-43.942487"/>
+      <trkpt lat="-19.928089" lon="-43.942516"/>
+      <trkpt lat="-19.928107" lon="-43.942520"/>
+      <trkpt lat="-19.928336" lon="-43.942581"/>
+      <trkpt lat="-19.928508" lon="-43.942652"/>
+      <trkpt lat="-19.928579" lon="-43.942666"/>
+      <trkpt lat="-19.928632" lon="-43.942676"/>
+      <trkpt lat="-19.928704" lon="-43.942689"/>
+      <trkpt lat="-19.929882" lon="-43.943005"/>
+      <trkpt lat="-19.930927" lon="-43.943239"/>
+      <trkpt lat="-19.931007" lon="-43.943196"/>
+      <trkpt lat="-19.931070" lon="-43.943149"/>
+      <trkpt lat="-19.931082" lon="-43.943190"/>
+      <trkpt lat="-19.931093" lon="-43.943231"/>
+      <trkpt lat="-19.931123" lon="-43.943275"/>
+      <trkpt lat="-19.931205" lon="-43.943329"/>
+      <trkpt lat="-19.931416" lon="-43.943388"/>
+      <trkpt lat="-19.932256" lon="-43.943641"/>
+      <trkpt lat="-19.932277" lon="-43.943626"/>
+      <trkpt lat="-19.932280" lon="-43.943607"/>
+      <trkpt lat="-19.932301" lon="-43.943592"/>
+      <trkpt lat="-19.932319" lon="-43.943595"/>
+      <trkpt lat="-19.932336" lon="-43.943598"/>
+      <trkpt lat="-19.932354" lon="-43.943602"/>
+      <trkpt lat="-19.932372" lon="-43.943605"/>
+      <trkpt lat="-19.932387" lon="-43.943627"/>
+      <trkpt lat="-19.932384" lon="-43.943646"/>
+      <trkpt lat="-19.932380" lon="-43.943665"/>
+      <trkpt lat="-19.933538" lon="-43.943997"/>
+      <trkpt lat="-19.933818" lon="-43.942865"/>
+      <trkpt lat="-19.933825" lon="-43.942828"/>
+      <trkpt lat="-19.933849" lon="-43.942793"/>
+      <trkpt lat="-19.933917" lon="-43.942825"/>
+      <trkpt lat="-19.934941" lon="-43.943074"/>
+      <trkpt lat="-19.935012" lon="-43.943088"/>
+      <trkpt lat="-19.935015" lon="-43.943069"/>
+      <trkpt lat="-19.935015" lon="-43.943069"/>
+      <trkpt lat="-19.935036" lon="-43.943053"/>
+      <trkpt lat="-19.935054" lon="-43.943057"/>
+      <trkpt lat="-19.935054" lon="-43.943057"/>
+      <trkpt lat="-19.935084" lon="-43.942985"/>
+      <trkpt lat="-19.935354" lon="-43.941812"/>
+      <trkpt lat="-19.935363" lon="-43.941756"/>
+      <trkpt lat="-19.935485" lon="-43.941798"/>
+      <trkpt lat="-19.936532" lon="-43.942129"/>
+      <trkpt lat="-19.936618" lon="-43.942164"/>
+      <trkpt lat="-19.936658" lon="-43.942036"/>
+      <trkpt lat="-19.936673" lon="-43.941941"/>
+      <trkpt lat="-19.936887" lon="-43.940992"/>
+      <trkpt lat="-19.936896" lon="-43.940935"/>
+      <trkpt lat="-19.936906" lon="-43.940879"/>
+      <trkpt lat="-19.936933" lon="-43.940826"/>
+      <trkpt lat="-19.936939" lon="-43.940788"/>
+      <trkpt lat="-19.936949" lon="-43.940731"/>
+      <trkpt lat="-19.937226" lon="-43.939619"/>
+      <trkpt lat="-19.937245" lon="-43.939506"/>
+      <trkpt lat="-19.937261" lon="-43.939412"/>
+      <trkpt lat="-19.937304" lon="-43.939265"/>
+      <trkpt lat="-19.937535" lon="-43.938318"/>
+      <trkpt lat="-19.937538" lon="-43.938299"/>
+      <trkpt lat="-19.937566" lon="-43.938246"/>
+      <trkpt lat="-19.937591" lon="-43.938095"/>
+      <trkpt lat="-19.937887" lon="-43.936870"/>
+      <trkpt lat="-19.936902" lon="-43.936609"/>
+      <trkpt lat="-19.936724" lon="-43.936576"/>
+      <trkpt lat="-19.936584" lon="-43.936530"/>
+      <trkpt lat="-19.935454" lon="-43.936261"/>
+      <trkpt lat="-19.935745" lon="-43.934957"/>
+      <trkpt lat="-19.934537" lon="-43.934596"/>
+      <trkpt lat="-19.933303" lon="-43.934289"/>
+      <trkpt lat="-19.932128" lon="-43.933954"/>
+      <trkpt lat="-19.932107" lon="-43.933969"/>
+      <trkpt lat="-19.932104" lon="-43.933988"/>
+      <trkpt lat="-19.932086" lon="-43.933985"/>
+      <trkpt lat="-19.932086" lon="-43.933985"/>
+      <trkpt lat="-19.932068" lon="-43.933981"/>
+      <trkpt lat="-19.932050" lon="-43.933978"/>
+      <trkpt lat="-19.932053" lon="-43.933959"/>
+      <trkpt lat="-19.932035" lon="-43.933956"/>
+      <trkpt lat="-19.932039" lon="-43.933937"/>
+      <trkpt lat="-19.930977" lon="-43.933584"/>
+      <trkpt lat="-19.930902" lon="-43.933590"/>
+      <trkpt lat="-19.930849" lon="-43.933580"/>
+      <trkpt lat="-19.930760" lon="-43.933563"/>
+      <trkpt lat="-19.930653" lon="-43.933543"/>
+      <trkpt lat="-19.930617" lon="-43.933536"/>
+      <trkpt lat="-19.929656" lon="-43.933241"/>
+      <trkpt lat="-19.928433" lon="-43.932974"/>
+      <trkpt lat="-19.928349" lon="-43.933036"/>
+      <trkpt lat="-19.928243" lon="-43.932900"/>
+      <trkpt lat="-19.928124" lon="-43.932956"/>
+      <trkpt lat="-19.927732" lon="-43.933212"/>
+      <trkpt lat="-19.927648" lon="-43.933274"/>
+      <trkpt lat="-19.927259" lon="-43.933513"/>
+      <trkpt lat="-19.927149" lon="-43.933511"/>
+      <trkpt lat="-19.927057" lon="-43.933514"/>
+      <trkpt lat="-19.927021" lon="-43.933507"/>
+      <trkpt lat="-19.927003" lon="-43.933504"/>
+      <trkpt lat="-19.926989" lon="-43.933482"/>
+      <trkpt lat="-19.926956" lon="-43.933456"/>
+      <trkpt lat="-19.926948" lon="-43.933396"/>
+    </trkseg>
+  </trk>
+</gpx>

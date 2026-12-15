@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Seu Nome Cartográfico" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Letra J — Rio Branco</name>
+    <desc>Percurso por ruas reais que forma a letra J em Rio Branco. Seu Nome Cartográfico.</desc>
+    <copyright author="Colaboradores do OpenStreetMap">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://henmelorique.github.io/seu-nome-cartografico/"><text>Seu Nome Cartográfico</text></link>
+    <bounds minlat="-9.974770" minlon="-67.815304" maxlat="-9.964471" maxlon="-67.807859"/>
+  </metadata>
+  <trk>
+    <name>Letra J — Rio Branco</name>
+    <trkseg>
+      <trkpt lat="-9.967367" lon="-67.815304"/>
+      <trkpt lat="-9.967285" lon="-67.815064"/>
+      <trkpt lat="-9.967184" lon="-67.814744"/>
+      <trkpt lat="-9.967001" lon="-67.814780"/>
+      <trkpt lat="-9.966883" lon="-67.814808"/>
+      <trkpt lat="-9.966779" lon="-67.814825"/>
+      <trkpt lat="-9.966691" lon="-67.814804"/>
+      <trkpt lat="-9.966619" lon="-67.814746"/>
+      <trkpt lat="-9.966561" lon="-67.814676"/>
+      <trkpt lat="-9.966517" lon="-67.814595"/>
+      <trkpt lat="-9.966488" lon="-67.814475"/>
+      <trkpt lat="-9.966324" lon="-67.814448"/>
+      <trkpt lat="-9.966234" lon="-67.814453"/>
+      <trkpt lat="-9.966145" lon="-67.814432"/>
+      <trkpt lat="-9.966041" lon="-67.814449"/>
+      <trkpt lat="-9.965872" lon="-67.814473"/>
+      <trkpt lat="-9.965664" lon="-67.814506"/>
+      <trkpt lat="-9.965335" lon="-67.813713"/>
+      <trkpt lat="-9.964833" lon="-67.812543"/>
+      <trkpt lat="-9.964793" lon="-67.812410"/>
+      <trkpt lat="-9.964727" lon="-67.812274"/>
+      <trkpt lat="-9.964471" lon="-67.811682"/>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="-9.964833" lon="-67.812543"/>
+      <trkpt lat="-9.964793" lon="-67.812410"/>
+      <trkpt lat="-9.964727" lon="-67.812274"/>
+      <trkpt lat="-9.966615" lon="-67.812273"/>
+      <trkpt lat="-9.966615" lon="-67.811535"/>
+      <trkpt lat="-9.966633" lon="-67.810733"/>
+      <trkpt lat="-9.967298" lon="-67.810624"/>
+      <trkpt lat="-9.967900" lon="-67.810495"/>
+      <trkpt lat="-9.968085" lon="-67.810434"/>
+      <trkpt lat="-9.968201" lon="-67.810431"/>
+      <trkpt lat="-9.968418" lon="-67.810438"/>
+      <trkpt lat="-9.968954" lon="-67.810485"/>
+      <trkpt lat="-9.968935" lon="-67.810405"/>
+      <trkpt lat="-9.968893" lon="-67.810298"/>
+      <trkpt lat="-9.968825" lon="-67.810189"/>
+      <trkpt lat="-9.968783" lon="-67.810081"/>
+      <trkpt lat="-9.968739" lon="-67.810000"/>
+      <trkpt lat="-9.968704" lon="-67.809958"/>
+      <trkpt lat="-9.968550" lon="-67.809659"/>
+      <trkpt lat="-9.968948" lon="-67.809513"/>
+      <trkpt lat="-9.969041" lon="-67.809483"/>
+      <trkpt lat="-9.970038" lon="-67.809091"/>
+      <trkpt lat="-9.971151" lon="-67.808698"/>
+      <trkpt lat="-9.971243" lon="-67.808667"/>
+      <trkpt lat="-9.971773" lon="-67.808481"/>
+      <trkpt lat="-9.973099" lon="-67.807859"/>
+      <trkpt lat="-9.973182" lon="-67.807932"/>
+      <trkpt lat="-9.973962" lon="-67.809748"/>
+      <trkpt lat="-9.973942" lon="-67.809837"/>
+      <trkpt lat="-9.974137" lon="-67.810243"/>
+      <trkpt lat="-9.974156" lon="-67.810322"/>
+      <trkpt lat="-9.974266" lon="-67.810539"/>
+      <trkpt lat="-9.974770" lon="-67.811684"/>
+      <trkpt lat="-9.973396" lon="-67.812275"/>
+      <trkpt lat="-9.973630" lon="-67.812839"/>
+    </trkseg>
+  </trk>
+</gpx>

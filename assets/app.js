@@ -283,7 +283,34 @@
       ['Rotação', d.rotacao ? `mapa girado ${Math.abs(d.rotacao)}° (${d.rotacao > 0 ? 'sentido horário' : 'sentido anti-horário'})` : 'nenhuma — norte para cima'],
     ];
     $('#ficha-dados').innerHTML = dados.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
-    $('#ficha-mapa').href = `https://www.openstreetmap.org/?mlat=${d.lat}&mlon=${d.lon}#map=15/${d.lat}/${d.lon}`;
+    const gpxUrl = new URL(`dados/gpx/${L}.gpx`, location.href).href;
+    $('#ficha-umap').href = `https://umap.openstreetmap.fr/pt-br/map/new/?dataUrl=${encodeURIComponent(gpxUrl)}&dataFormat=gpx#16/${d.lat}/${d.lon}`;
+    $('#ficha-editor').href = `https://www.openstreetmap.org/edit#map=16/${d.lat}/${d.lon}&gpx=${encodeURIComponent(gpxUrl)}`;
+    const baixar = $('#ficha-baixar-gpx');
+    baixar.href = gpxUrl;
+    baixar.setAttribute('download', `letra-${L.toLowerCase()}-${semAcento(d.cidade).toLowerCase().replace(/[^a-z]+/g, '-')}.gpx`);
+    const caixa = $('#ficha-xml'), botaoXml = $('#ficha-xml-botao'), pre = $('#ficha-xml-texto');
+    caixa.hidden = true; botaoXml.setAttribute('aria-expanded', 'false'); botaoXml.textContent = 'Ver XML (GPX)';
+    pre.textContent = '';
+    botaoXml.onclick = async () => {
+      const abrir = caixa.hidden;
+      caixa.hidden = !abrir;
+      botaoXml.setAttribute('aria-expanded', String(abrir));
+      botaoXml.textContent = abrir ? 'Esconder XML' : 'Ver XML (GPX)';
+      if (abrir && !pre.textContent) {
+        pre.textContent = 'Carregando…';
+        try { pre.textContent = await (await fetch(gpxUrl)).text(); }
+        catch (e) { pre.textContent = 'Não foi possível carregar o arquivo.'; }
+      }
+    };
+    $('#ficha-copiar').onclick = async () => {
+      try {
+        const txt = pre.textContent && pre.textContent !== 'Carregando…' ? pre.textContent : await (await fetch(gpxUrl)).text();
+        await navigator.clipboard.writeText(txt);
+        $('#ficha-copiar').textContent = 'Copiado!';
+        setTimeout(() => { $('#ficha-copiar').textContent = 'Copiar'; }, 1500);
+      } catch (e) { $('#ficha-copiar').textContent = 'Não deu para copiar'; }
+    };
     $('#ficha-usar').onclick = () => {
       $('#ficha').close();
       estado.palavra = (estado.palavra || '') + L;

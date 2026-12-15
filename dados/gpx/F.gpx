@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Seu Nome Cartográfico" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Letra F — Aracaju</name>
+    <desc>Percurso por ruas reais que forma a letra F em Aracaju. Seu Nome Cartográfico.</desc>
+    <copyright author="Colaboradores do OpenStreetMap">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://henmelorique.github.io/seu-nome-cartografico/"><text>Seu Nome Cartográfico</text></link>
+    <bounds minlat="-10.917953" minlon="-37.059588" maxlat="-10.906120" maxlon="-37.050312"/>
+  </metadata>
+  <trk>
+    <name>Letra F — Aracaju</name>
+    <trkseg>
+      <trkpt lat="-10.906500" lon="-37.050312"/>
+      <trkpt lat="-10.906337" lon="-37.050312"/>
+      <trkpt lat="-10.906265" lon="-37.050312"/>
+      <trkpt lat="-10.906175" lon="-37.050312"/>
+      <trkpt lat="-10.906175" lon="-37.050403"/>
+      <trkpt lat="-10.906156" lon="-37.051282"/>
+      <trkpt lat="-10.906138" lon="-37.052032"/>
+      <trkpt lat="-10.906120" lon="-37.052306"/>
+      <trkpt lat="-10.906120" lon="-37.052398"/>
+      <trkpt lat="-10.906138" lon="-37.052508"/>
+      <trkpt lat="-10.906138" lon="-37.052581"/>
+      <trkpt lat="-10.906156" lon="-37.052855"/>
+      <trkpt lat="-10.906175" lon="-37.053313"/>
+      <trkpt lat="-10.906175" lon="-37.053386"/>
+      <trkpt lat="-10.906265" lon="-37.054850"/>
+      <trkpt lat="-10.906319" lon="-37.055856"/>
+      <trkpt lat="-10.906410" lon="-37.057484"/>
+      <trkpt lat="-10.906410" lon="-37.057576"/>
+      <trkpt lat="-10.906518" lon="-37.059058"/>
+      <trkpt lat="-10.906609" lon="-37.058966"/>
+      <trkpt lat="-10.906645" lon="-37.058911"/>
+      <trkpt lat="-10.906663" lon="-37.058875"/>
+      <trkpt lat="-10.906663" lon="-37.058802"/>
+      <trkpt lat="-10.906681" lon="-37.058747"/>
+      <trkpt lat="-10.906735" lon="-37.058289"/>
+      <trkpt lat="-10.906862" lon="-37.058308"/>
+      <trkpt lat="-10.906916" lon="-37.058344"/>
+      <trkpt lat="-10.906934" lon="-37.058381"/>
+      <trkpt lat="-10.907332" lon="-37.059588"/>
+      <trkpt lat="-10.907984" lon="-37.059588"/>
+      <trkpt lat="-10.908002" lon="-37.058216"/>
+      <trkpt lat="-10.908527" lon="-37.058235"/>
+      <trkpt lat="-10.908888" lon="-37.058216"/>
+      <trkpt lat="-10.909431" lon="-37.058216"/>
+      <trkpt lat="-10.909467" lon="-37.058417"/>
+      <trkpt lat="-10.909884" lon="-37.058363"/>
+      <trkpt lat="-10.910553" lon="-37.058363"/>
+      <trkpt lat="-10.911548" lon="-37.058454"/>
+      <trkpt lat="-10.912742" lon="-37.058491"/>
+      <trkpt lat="-10.913303" lon="-37.058509"/>
+      <trkpt lat="-10.913502" lon="-37.058509"/>
+      <trkpt lat="-10.914063" lon="-37.058509"/>
+      <trkpt lat="-10.914208" lon="-37.058527"/>
+      <trkpt lat="-10.915022" lon="-37.058509"/>
+      <trkpt lat="-10.915728" lon="-37.058509"/>
+      <trkpt lat="-10.916144" lon="-37.058509"/>
+      <trkpt lat="-10.917410" lon="-37.058527"/>
+      <trkpt lat="-10.917953" lon="-37.058527"/>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="-10.911548" lon="-37.058454"/>
+      <trkpt lat="-10.911566" lon="-37.057539"/>
+      <trkpt lat="-10.911566" lon="-37.057411"/>
+      <trkpt lat="-10.911566" lon="-37.057283"/>
+      <trkpt lat="-10.911584" lon="-37.056094"/>
+      <trkpt lat="-10.911584" lon="-37.056021"/>
+      <trkpt lat="-10.911602" lon="-37.054996"/>
+      <trkpt lat="-10.911602" lon="-37.054904"/>
+      <trkpt lat="-10.911602" lon="-37.054831"/>
+      <trkpt lat="-10.911602" lon="-37.053862"/>
+      <trkpt lat="-10.911602" lon="-37.053788"/>
+      <trkpt lat="-10.911621" lon="-37.052727"/>
+      <trkpt lat="-10.911621" lon="-37.052654"/>
+      <trkpt lat="-10.911621" lon="-37.052562"/>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Seu Nome Cartográfico" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Letra T — Porto Alegre</name>
+    <desc>Percurso por ruas reais que forma a letra T em Porto Alegre. Seu Nome Cartográfico.</desc>
+    <copyright author="Colaboradores do OpenStreetMap">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://henmelorique.github.io/seu-nome-cartografico/"><text>Seu Nome Cartográfico</text></link>
+    <bounds minlat="-30.039772" minlon="-51.213267" maxlat="-30.027957" maxlon="-51.203035"/>
+  </metadata>
+  <trk>
+    <name>Letra T — Porto Alegre</name>
+    <trkseg>
+      <trkpt lat="-30.028609" lon="-51.213267"/>
+      <trkpt lat="-30.028464" lon="-51.212291"/>
+      <trkpt lat="-30.028265" lon="-51.210818"/>
+      <trkpt lat="-30.027957" lon="-51.208846"/>
+      <trkpt lat="-30.028681" lon="-51.208556"/>
+      <trkpt lat="-30.028663" lon="-51.208452"/>
+      <trkpt lat="-30.028609" lon="-51.208244"/>
+      <trkpt lat="-30.028536" lon="-51.207933"/>
+      <trkpt lat="-30.028446" lon="-51.207580"/>
+      <trkpt lat="-30.028374" lon="-51.207290"/>
+      <trkpt lat="-30.028156" lon="-51.206460"/>
+      <trkpt lat="-30.028138" lon="-51.206356"/>
+      <trkpt lat="-30.028030" lon="-51.205982"/>
+      <trkpt lat="-30.028012" lon="-51.205962"/>
+      <trkpt lat="-30.027994" lon="-51.205879"/>
+      <trkpt lat="-30.028084" lon="-51.205879"/>
+      <trkpt lat="-30.028808" lon="-51.205837"/>
+      <trkpt lat="-30.028754" lon="-51.204965"/>
+      <trkpt lat="-30.028717" lon="-51.204343"/>
+      <trkpt lat="-30.028681" lon="-51.203035"/>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="-30.028609" lon="-51.208244"/>
+      <trkpt lat="-30.028663" lon="-51.208452"/>
+      <trkpt lat="-30.028663" lon="-51.208473"/>
+      <trkpt lat="-30.028681" lon="-51.208493"/>
+      <trkpt lat="-30.028717" lon="-51.208514"/>
+      <trkpt lat="-30.028735" lon="-51.208514"/>
+      <trkpt lat="-30.028844" lon="-51.208493"/>
+      <trkpt lat="-30.028898" lon="-51.208473"/>
+      <trkpt lat="-30.028934" lon="-51.208473"/>
+      <trkpt lat="-30.028953" lon="-51.208452"/>
+      <trkpt lat="-30.028971" lon="-51.208452"/>
+      <trkpt lat="-30.028989" lon="-51.208410"/>
+      <trkpt lat="-30.029007" lon="-51.208390"/>
+      <trkpt lat="-30.029025" lon="-51.208514"/>
+      <trkpt lat="-30.029387" lon="-51.208493"/>
+      <trkpt lat="-30.029495" lon="-51.208493"/>
+      <trkpt lat="-30.029676" lon="-51.208493"/>
+      <trkpt lat="-30.030273" lon="-51.208473"/>
+      <trkpt lat="-30.031088" lon="-51.208452"/>
+      <trkpt lat="-30.031703" lon="-51.208431"/>
+      <trkpt lat="-30.031775" lon="-51.208431"/>
+      <trkpt lat="-30.032028" lon="-51.208431"/>
+      <trkpt lat="-30.032065" lon="-51.208431"/>
+      <trkpt lat="-30.032517" lon="-51.208431"/>
+      <trkpt lat="-30.033005" lon="-51.208410"/>
+      <trkpt lat="-30.034742" lon="-51.208390"/>
+      <trkpt lat="-30.035140" lon="-51.208369"/>
+      <trkpt lat="-30.036461" lon="-51.208327"/>
+      <trkpt lat="-30.036642" lon="-51.208327"/>
+      <trkpt lat="-30.036696" lon="-51.208327"/>
+      <trkpt lat="-30.036913" lon="-51.208286"/>
+      <trkpt lat="-30.036986" lon="-51.208265"/>
+      <trkpt lat="-30.037076" lon="-51.208244"/>
+      <trkpt lat="-30.037058" lon="-51.208265"/>
+      <trkpt lat="-30.037058" lon="-51.208348"/>
+      <trkpt lat="-30.039356" lon="-51.208244"/>
+      <trkpt lat="-30.039646" lon="-51.208224"/>
+      <trkpt lat="-30.039772" lon="-51.208224"/>
+    </trkseg>
+  </trk>
+</gpx>

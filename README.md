@@ -53,7 +53,13 @@ Você decide onde a palavra quebra: digite `/` (ou aperte Enter) no campo, ou to
 
 ## Aba Alfabeto
 
-Mostra as 26 letras. Cada uma abre uma ficha com a capital, as coordenadas do centro do recorte, o tamanho do recorte e quanto o mapa foi girado, com link para o lugar no OpenStreetMap.
+Mostra as 26 letras. Cada uma abre uma ficha com a capital, as coordenadas do centro do recorte, o tamanho do recorte e quanto o mapa foi girado.
+
+Cada letra também tem um arquivo **GPX** (XML) com o percurso em coordenadas reais (WGS84), em `dados/gpx/`. Pela ficha, dá para:
+
+- **Ver a letra no mapa** — abre o [uMap](https://umap.openstreetmap.fr/) com o percurso destacado sobre o OpenStreetMap, sem login;
+- **Abrir no editor do OSM** — abre o editor do openstreetmap.org com o percurso como trilha GPX (pede login no OSM);
+- **Ver, copiar ou baixar o XML** do GPX.
 
 ## Estrutura
 
@@ -63,6 +69,7 @@ assets/app.js         decodificação dos traçados, desenho no canvas e control
 assets/style.css      estilos
 assets/Ultra-*.ttf    fonte Ultra (Apache 2.0)
 dados/alfabeto.json   ruas e percurso de cada letra
+dados/gpx/*.gpx       percurso de cada letra em coordenadas reais (GPX)
 ```
 
 Em `dados/alfabeto.json`, cada letra tem a capital, as coordenadas do centro do recorte, a rotação aplicada, o lado do recorte em metros e dois traçados codificados (`ruas` e `letra`). As coordenadas estão em metros dentro do recorte, quantizadas (10 m para as ruas, 2 m para a letra) e codificadas como deltas em base 26 — a função `decodificar` em `assets/app.js` faz o caminho inverso.

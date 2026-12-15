@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Seu Nome Cartográfico" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Letra E — Macapá</name>
+    <desc>Percurso por ruas reais que forma a letra E em Macapá. Seu Nome Cartográfico.</desc>
+    <copyright author="Colaboradores do OpenStreetMap">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://henmelorique.github.io/seu-nome-cartografico/"><text>Seu Nome Cartográfico</text></link>
+    <bounds minlat="0.025622" minlon="-51.069026" maxlat="0.037944" maxlon="-51.060007"/>
+  </metadata>
+  <trk>
+    <name>Letra E — Macapá</name>
+    <trkseg>
+      <trkpt lat="0.037419" lon="-51.060007"/>
+      <trkpt lat="0.037437" lon="-51.060618"/>
+      <trkpt lat="0.037491" lon="-51.061373"/>
+      <trkpt lat="0.037564" lon="-51.062002"/>
+      <trkpt lat="0.037564" lon="-51.062055"/>
+      <trkpt lat="0.037527" lon="-51.062289"/>
+      <trkpt lat="0.037546" lon="-51.062846"/>
+      <trkpt lat="0.037582" lon="-51.063547"/>
+      <trkpt lat="0.037636" lon="-51.064086"/>
+      <trkpt lat="0.037636" lon="-51.064122"/>
+      <trkpt lat="0.037672" lon="-51.064589"/>
+      <trkpt lat="0.037726" lon="-51.065128"/>
+      <trkpt lat="0.037726" lon="-51.065325"/>
+      <trkpt lat="0.037745" lon="-51.065631"/>
+      <trkpt lat="0.037799" lon="-51.066188"/>
+      <trkpt lat="0.037944" lon="-51.068236"/>
+      <trkpt lat="0.037111" lon="-51.068272"/>
+      <trkpt lat="0.036225" lon="-51.068344"/>
+      <trkpt lat="0.035392" lon="-51.068415"/>
+      <trkpt lat="0.034415" lon="-51.068487"/>
+      <trkpt lat="0.033456" lon="-51.068559"/>
+      <trkpt lat="0.032588" lon="-51.068613"/>
+      <trkpt lat="0.031810" lon="-51.068667"/>
+      <trkpt lat="0.031122" lon="-51.068721"/>
+      <trkpt lat="0.030344" lon="-51.068793"/>
+      <trkpt lat="0.029675" lon="-51.068847"/>
+      <trkpt lat="0.029566" lon="-51.068847"/>
+      <trkpt lat="0.028879" lon="-51.068901"/>
+      <trkpt lat="0.028807" lon="-51.068901"/>
+      <trkpt lat="0.028445" lon="-51.068901"/>
+      <trkpt lat="0.028354" lon="-51.068901"/>
+      <trkpt lat="0.027992" lon="-51.068595"/>
+      <trkpt lat="0.028029" lon="-51.068954"/>
+      <trkpt lat="0.027287" lon="-51.068990"/>
+      <trkpt lat="0.026527" lon="-51.069026"/>
+      <trkpt lat="0.026436" lon="-51.067787"/>
+      <trkpt lat="0.026418" lon="-51.067212"/>
+      <trkpt lat="0.026346" lon="-51.067140"/>
+      <trkpt lat="0.026093" lon="-51.067032"/>
+      <trkpt lat="0.025658" lon="-51.067014"/>
+      <trkpt lat="0.025658" lon="-51.066960"/>
+      <trkpt lat="0.025640" lon="-51.066816"/>
+      <trkpt lat="0.025622" lon="-51.066745"/>
+      <trkpt lat="0.026038" lon="-51.066745"/>
+      <trkpt lat="0.026400" lon="-51.066852"/>
+      <trkpt lat="0.026274" lon="-51.064930"/>
+      <trkpt lat="0.026274" lon="-51.064876"/>
+      <trkpt lat="0.026183" lon="-51.063403"/>
+      <trkpt lat="0.026165" lon="-51.063259"/>
+      <trkpt lat="0.026147" lon="-51.062864"/>
+      <trkpt lat="0.026147" lon="-51.062810"/>
+      <trkpt lat="0.026002" lon="-51.060780"/>
+      <trkpt lat="0.026744" lon="-51.060744"/>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="0.032588" lon="-51.068613"/>
+      <trkpt lat="0.032461" lon="-51.066565"/>
+      <trkpt lat="0.032335" lon="-51.064499"/>
+      <trkpt lat="0.032317" lon="-51.064463"/>
+      <trkpt lat="0.032172" lon="-51.062433"/>
+      <trkpt lat="0.032172" lon="-51.062397"/>
+    </trkseg>
+  </trk>
+</gpx>

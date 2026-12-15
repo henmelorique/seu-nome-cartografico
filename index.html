@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=3">
+  <link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
   <header class="topo">
@@ -79,11 +79,24 @@
         <h3 id="ficha-cidade"></h3>
         <dl id="ficha-dados"></dl>
         <div class="ficha-acoes">
-          <a id="ficha-mapa" class="botao" target="_blank" rel="noopener">Ver no OpenStreetMap</a>
+          <a id="ficha-umap" class="botao" target="_blank" rel="noopener">Ver a letra no mapa</a>
+          <a id="ficha-editor" class="botao secundario" target="_blank" rel="noopener">Abrir no editor do OSM</a>
+          <button type="button" id="ficha-xml-botao" class="botao secundario" aria-expanded="false" aria-controls="ficha-xml">Ver XML (GPX)</button>
           <button type="button" id="ficha-usar" class="botao secundario">Escrever com esta letra</button>
         </div>
+        <p class="ficha-nota">“Ver a letra no mapa” abre o uMap, um mapa do ecossistema OpenStreetMap, sem precisar de login. O editor do OSM pede login e mostra o percurso como uma trilha GPX sobre o mapa.</p>
       </div>
       <button type="button" class="fechar" id="ficha-fechar" aria-label="Fechar">×</button>
+      <div class="ficha-xml" id="ficha-xml" hidden>
+        <div class="ficha-xml-topo">
+          <span class="rotulo">GPX da letra</span>
+          <span class="ficha-xml-acoes">
+            <button type="button" id="ficha-copiar" class="botao secundario pequeno">Copiar</button>
+            <a id="ficha-baixar-gpx" class="botao secundario pequeno" download>Baixar .gpx</a>
+          </span>
+        </div>
+        <pre id="ficha-xml-texto" tabindex="0"></pre>
+      </div>
     </div>
   </dialog>
 
@@ -92,6 +105,6 @@
     <p>Dados de ruas © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a>, sob licença ODbL. Fonte Ultra (Apache 2.0). <a href="https://github.com/henmelorique/seu-nome-cartografico">Código no GitHub</a>.</p>
   </footer>
 
-  <script src="assets/app.js?v=3"></script>
+  <script src="assets/app.js?v=4"></script>
 </body>
 </html>

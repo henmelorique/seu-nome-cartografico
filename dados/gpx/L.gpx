@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Seu Nome Cartográfico" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Letra L — João Pessoa</name>
+    <desc>Percurso por ruas reais que forma a letra L em João Pessoa. Seu Nome Cartográfico.</desc>
+    <copyright author="Colaboradores do OpenStreetMap">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://henmelorique.github.io/seu-nome-cartografico/"><text>Seu Nome Cartográfico</text></link>
+    <bounds minlat="-7.122400" minlon="-34.875456" maxlat="-7.108101" maxlon="-34.867138"/>
+  </metadata>
+  <trk>
+    <name>Letra L — João Pessoa</name>
+    <trkseg>
+      <trkpt lat="-7.108101" lon="-34.869464"/>
+      <trkpt lat="-7.108570" lon="-34.869882"/>
+      <trkpt lat="-7.108671" lon="-34.869961"/>
+      <trkpt lat="-7.108809" lon="-34.870083"/>
+      <trkpt lat="-7.108959" lon="-34.870148"/>
+      <trkpt lat="-7.109219" lon="-34.870277"/>
+      <trkpt lat="-7.109466" lon="-34.870357"/>
+      <trkpt lat="-7.109853" lon="-34.870518"/>
+      <trkpt lat="-7.110140" lon="-34.870600"/>
+      <trkpt lat="-7.110808" lon="-34.870819"/>
+      <trkpt lat="-7.111682" lon="-34.871115"/>
+      <trkpt lat="-7.112291" lon="-34.871362"/>
+      <trkpt lat="-7.112378" lon="-34.871392"/>
+      <trkpt lat="-7.112965" lon="-34.871606"/>
+      <trkpt lat="-7.113322" lon="-34.871749"/>
+      <trkpt lat="-7.113615" lon="-34.871856"/>
+      <trkpt lat="-7.113774" lon="-34.871906"/>
+      <trkpt lat="-7.113971" lon="-34.871999"/>
+      <trkpt lat="-7.114079" lon="-34.872102"/>
+      <trkpt lat="-7.114161" lon="-34.872213"/>
+      <trkpt lat="-7.114273" lon="-34.872382"/>
+      <trkpt lat="-7.114406" lon="-34.872585"/>
+      <trkpt lat="-7.114460" lon="-34.872636"/>
+      <trkpt lat="-7.114623" lon="-34.872898"/>
+      <trkpt lat="-7.114667" lon="-34.872965"/>
+      <trkpt lat="-7.114803" lon="-34.873274"/>
+      <trkpt lat="-7.115032" lon="-34.873782"/>
+      <trkpt lat="-7.115103" lon="-34.873949"/>
+      <trkpt lat="-7.115172" lon="-34.874010"/>
+      <trkpt lat="-7.115181" lon="-34.873994"/>
+      <trkpt lat="-7.115197" lon="-34.874003"/>
+      <trkpt lat="-7.115212" lon="-34.874012"/>
+      <trkpt lat="-7.115253" lon="-34.874014"/>
+      <trkpt lat="-7.115336" lon="-34.873979"/>
+      <trkpt lat="-7.115411" lon="-34.873813"/>
+      <trkpt lat="-7.115456" lon="-34.873735"/>
+      <trkpt lat="-7.115501" lon="-34.873656"/>
+      <trkpt lat="-7.116563" lon="-34.874604"/>
+      <trkpt lat="-7.116648" lon="-34.874674"/>
+      <trkpt lat="-7.116679" lon="-34.874692"/>
+      <trkpt lat="-7.116686" lon="-34.874717"/>
+      <trkpt lat="-7.116749" lon="-34.874753"/>
+      <trkpt lat="-7.118272" lon="-34.875445"/>
+      <trkpt lat="-7.118328" lon="-34.875456"/>
+      <trkpt lat="-7.118652" lon="-34.874786"/>
+      <trkpt lat="-7.118681" lon="-34.874699"/>
+      <trkpt lat="-7.118960" lon="-34.874107"/>
+      <trkpt lat="-7.119044" lon="-34.873926"/>
+      <trkpt lat="-7.119275" lon="-34.873453"/>
+      <trkpt lat="-7.119377" lon="-34.873240"/>
+      <trkpt lat="-7.119397" lon="-34.873168"/>
+      <trkpt lat="-7.119467" lon="-34.873083"/>
+      <trkpt lat="-7.119539" lon="-34.872958"/>
+      <trkpt lat="-7.119698" lon="-34.872610"/>
+      <trkpt lat="-7.119725" lon="-34.872563"/>
+      <trkpt lat="-7.119752" lon="-34.872516"/>
+      <trkpt lat="-7.120097" lon="-34.871774"/>
+      <trkpt lat="-7.120466" lon="-34.871026"/>
+      <trkpt lat="-7.120477" lon="-34.870970"/>
+      <trkpt lat="-7.120511" lon="-34.870948"/>
+      <trkpt lat="-7.120523" lon="-34.870892"/>
+      <trkpt lat="-7.120550" lon="-34.870845"/>
+      <trkpt lat="-7.120912" lon="-34.870071"/>
+      <trkpt lat="-7.120976" lon="-34.869962"/>
+      <trkpt lat="-7.121338" lon="-34.869188"/>
+      <trkpt lat="-7.121728" lon="-34.868368"/>
+      <trkpt lat="-7.121748" lon="-34.868296"/>
+      <trkpt lat="-7.122312" lon="-34.867138"/>
+      <trkpt lat="-7.122400" lon="-34.867167"/>
+    </trkseg>
+  </trk>
+</gpx>
