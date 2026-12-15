@@ -70,6 +70,7 @@ assets/style.css      estilos
 assets/Ultra-*.ttf    fonte Ultra (Apache 2.0)
 dados/alfabeto.json   ruas e percurso de cada letra
 dados/gpx/*.gpx       percurso de cada letra em coordenadas reais (GPX)
+dados/geojson/*.geojson  o mesmo percurso em GeoJSON, com estilo para o uMap
 ```
 
 Em `dados/alfabeto.json`, cada letra tem a capital, as coordenadas do centro do recorte, a rotação aplicada, o lado do recorte em metros e dois traçados codificados (`ruas` e `letra`). As coordenadas estão em metros dentro do recorte, quantizadas (10 m para as ruas, 2 m para a letra) e codificadas como deltas em base 26 — a função `decodificar` em `assets/app.js` faz o caminho inverso.

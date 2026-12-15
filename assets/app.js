@@ -284,7 +284,8 @@
     ];
     $('#ficha-dados').innerHTML = dados.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
     const gpxUrl = new URL(`dados/gpx/${L}.gpx`, location.href).href;
-    $('#ficha-umap').href = `https://umap.openstreetmap.fr/pt-br/map/new/?dataUrl=${encodeURIComponent(gpxUrl)}&dataFormat=gpx#16/${d.lat}/${d.lon}`;
+    const geoUrl = new URL(`dados/geojson/${L}.geojson`, location.href).href;
+    $('#ficha-umap').href = `https://umap.openstreetmap.fr/pt-br/map/new/?dataUrl=${encodeURIComponent(geoUrl)}&dataFormat=geojson#16/${d.lat}/${d.lon}`;
     $('#ficha-editor').href = `https://www.openstreetmap.org/edit#map=16/${d.lat}/${d.lon}&gpx=${encodeURIComponent(gpxUrl)}`;
     const baixar = $('#ficha-baixar-gpx');
     baixar.href = gpxUrl;
